@@ -1,0 +1,43 @@
+<resources>
+    //login page
+    <string name="app_name">GradeIT</string>
+    <string name="login_staff_no">Staff Number</string>
+    <string name="login_password_input">Password</string>
+    <string name="login_button">Login</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="login_text">Login</string>
+    <string name="person_icon">person_icon</string>
+    <string name="signup_link_text">Don\'t have an account? Sign Up</string>
+
+    //registration page
+    <string name="reg_staff_no">Staff Number</string>
+    <string name="reg_password_input">Password</string>
+    <string name="confirm_password_input">Confirm Password</string>
+    <string name="reg_button">Sign Up</string>
+    <string name="reg_cancel_button">Cancel</string>
+    <string name="reg_text">Sign Up</string>
+    <string name="reg_person_icon">person_icon</string>
+    <string name="first_name">First Name</string>"
+    <string name="last_name">Last Name</string>"
+    <string name="middle_name">Middle Name</string>
+    <string name="id_no">Id Number</string>
+    <string name="select_image">Select Profile Image</string>'
+    <string name="no_image_selected_toast">No image selected</string>
+    <string name="registration_cancelled_toast">Registration cancelled</string>
+    <string name="select_profile_image_prompt">Please select a profile image</string>
+    <string name="registration_successful_simulated_toast">Registration Successful (Simulated)!</string>
+    <string name="error_first_name_required">First name is required</string>
+    <string name="error_middle_name_required">Middle name is required</string>
+    <string name="error_last_name_required">Last name is required</string>
+    <string name="error_id_number_required">ID number is required</string>
+    <string name="error_staff_number_required">Staff number is required</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_password_length">Password must be at least 6 characters</string>
+    <string name="error_confirm_password_required">Please confirm your password</string>
+    <string name="error_passwords_do_not_match">Passwords do not match</string>
+    <string name="crop_image_title">Crop Image</string>
+    <string name="error_cropping_image">Error cropping image</string>
+
+
+
+</resources>
